@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manufacturing-quality-toolkit"
+version = "6.3.0"
+description = "Manufacturing quality analytics toolkit: Cpk, NCMR Pareto, and guarded cluster EDA."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "plotly",
+    "scikit-learn",
+    "typer",
+    "pydantic>=2",
+    "loguru",
+    "rich",
+    "tqdm",
+    "openpyxl",
+]
+
+[project.optional-dependencies]
+parquet = ["pyarrow"]
+png = ["kaleido"]
+dev = ["pytest", "ruff", "isort", "radon"]
+
+[project.scripts]
+manufacturing-quality-toolkit = "quality_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["quality_toolkit*"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+line_length = 100

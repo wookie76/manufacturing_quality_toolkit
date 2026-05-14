@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+plotly
+kaleido
+scikit-learn
+typer
+pydantic>=2
+loguru
+rich
+tqdm
+openpyxl
+pytest
