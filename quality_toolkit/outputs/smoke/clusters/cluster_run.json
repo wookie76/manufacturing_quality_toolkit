@@ -1,0 +1,7 @@
+{
+  "selected_k": 6,
+  "group_count": 135,
+  "feature_count": 11,
+  "chart_mode": "clean",
+  "warning": "KMeans clusters are exploratory pattern groups only. They do not prove root cause, containment need, or process ownership."
+}

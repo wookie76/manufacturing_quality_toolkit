@@ -1,0 +1,11 @@
+{
+  "chart_mode": "clean",
+  "events": 500,
+  "unique_parts": 500,
+  "total_nonconforming_qty": 5016,
+  "scrap_events": 337,
+  "scrap_event_rate": "67.40%",
+  "repeat_event_rate": "15.80%",
+  "top_department": "Brake",
+  "top_category": "Dimensional Failure"
+}

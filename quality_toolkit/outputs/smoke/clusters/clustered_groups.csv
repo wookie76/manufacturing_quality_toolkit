@@ -1,0 +1,136 @@
+department_clean,discrepancy_categories_clean,event_count,total_qty,avg_qty,max_qty,scrap_rate,repeat_rate,rma_rate,tolerance_text_rate,inch_mark_rate,avg_text_length,unique_parts,group_key,cluster,pca_1,pca_2
+Brake,Dimensional Failure,90,960,10.666666666666666,82,0.6777777777777778,0.13333333333333333,0.03333333333333333,1.0,0.18888888888888888,66.53333333333333,90,Brake | Dimensional Failure,2,12.255316208152447,0.7008943567664297
+Brake,Operator Error,68,959,14.102941176470589,138,0.6470588235294118,0.19117647058823528,0.10294117647058823,0.5,0.22058823529411764,65.1470588235294,68,Brake | Operator Error,2,11.430551907121306,-0.2948666081145135
+Brake,Bent Backwards,77,912,11.844155844155845,121,0.6623376623376623,0.16883116883116883,0.012987012987012988,0.44155844155844154,0.15584415584415584,81.3896103896104,77,Brake | Bent Backwards,2,11.669217272843607,0.031662675705372394
+Brake,Operator Error;Dimensional Failure,11,157,14.272727272727273,63,0.5454545454545454,0.0,0.0,0.2727272727272727,0.18181818181818182,71.36363636363636,11,Brake | Operator Error;Dimensional Failure,1,2.091154789444693,-0.3521009230912763
+Brake,Wrong Material;Bent Backwards,1,154,154.0,154,0.0,0.0,0.0,0.0,0.0,50.0,1,Brake | Wrong Material;Bent Backwards,5,4.49678123001232,-2.7549670647572873
+Engineering,Dimensional Failure,18,97,5.388888888888889,18,0.7222222222222222,0.2777777777777778,0.05555555555555555,1.0,0.2222222222222222,63.72222222222222,18,Engineering | Dimensional Failure,1,1.5104229790510304,0.6302140883416052
+Brake,Painting,5,92,18.4,46,0.6,0.0,0.0,0.0,0.0,63.2,5,Brake | Painting,0,1.0192103346074957,-1.1992931726486307
+Assembly,Dimensional Failure,7,84,12.0,46,0.5714285714285714,0.0,0.0,1.0,0.2857142857142857,72.57142857142857,7,Assembly | Dimensional Failure,1,1.1604355965241824,0.8291427655312446
+Weld,Cosmetic Damage,3,67,22.333333333333332,48,1.0,0.0,0.0,0.3333333333333333,0.0,56.333333333333336,3,Weld | Cosmetic Damage,0,0.7754789545756907,-1.1870255042596851
+Engineering,Missing Feature,2,66,33.0,61,1.0,0.0,0.0,0.5,0.0,55.5,2,Engineering | Missing Feature,0,1.0521543887838785,-1.1397784023441735
+Brake,Bent Backwards;Dimensional Failure,12,61,5.083333333333333,19,0.75,0.0,0.0,0.25,0.16666666666666666,61.333333333333336,12,Brake | Bent Backwards;Dimensional Failure,0,0.8502391806469715,-0.4646921575211159
+Assembly,Contamination,1,56,56.0,56,0.0,0.0,0.0,1.0,1.0,64.0,1,Assembly | Contamination,3,1.3246876400086731,1.7365995781319052
+Weld,Dimensional Failure,6,52,8.666666666666666,17,0.8333333333333334,0.0,0.0,1.0,0.16666666666666666,83.66666666666667,6,Weld | Dimensional Failure,1,0.3236298070970758,0.8395949021902275
+Engineering,Cosmetic Damage,5,52,10.4,36,0.6,0.4,0.0,0.8,0.2,68.4,5,Engineering | Cosmetic Damage,1,0.5930528529655187,0.3633242568125003
+Brake,Operator Error;Painting,2,52,26.0,47,0.5,0.0,0.0,0.5,0.5,51.5,2,Brake | Operator Error;Painting,1,0.7687804589936024,0.02414980354355993
+Manual Machining,Dimensional Failure,1,47,47.0,47,0.0,0.0,0.0,1.0,1.0,99.0,1,Manual Machining | Dimensional Failure,3,1.036002937077642,2.550511096004152
+Manual Machining,Cosmetic Damage,2,42,21.0,34,1.0,0.5,0.0,0.0,0.0,46.0,2,Manual Machining | Cosmetic Damage,0,0.23656141626254393,-1.7695431127752481
+Assembly,Bent Backwards,4,35,8.75,16,0.75,0.0,0.0,0.0,0.0,53.0,4,Assembly | Bent Backwards,0,0.02067846143204463,-1.290254188962226
+Outside Processing,Dimensional Failure,4,34,8.5,13,0.5,0.0,0.0,1.0,0.0,49.0,4,Outside Processing | Dimensional Failure,1,0.04568451406766576,0.0584709362665401
+Handling,Painting,1,34,34.0,34,1.0,0.0,0.0,1.0,0.0,75.0,1,Handling | Painting,1,0.37612651515870926,-0.02096975483210939
+Brake,Dimensional Failure;Hardware Installed Incorrectly,1,33,33.0,33,1.0,0.0,0.0,1.0,0.0,49.0,1,Brake | Dimensional Failure;Hardware Installed Incorrectly,1,0.3344402785527039,-0.5282505353989541
+Brake,Bent Backwards;Operator Error,2,31,15.5,30,0.5,0.5,0.0,1.0,0.0,84.0,2,Brake | Bent Backwards;Operator Error,1,0.20644997488579872,0.6094043549062159
+Laser,Dimensional Failure,2,30,15.0,27,0.5,0.5,0.0,1.0,0.0,112.5,2,Laser | Dimensional Failure,1,0.14987712330676833,1.195341912205814
+Engineering,Operator Error,1,30,30.0,30,1.0,0.0,0.0,0.0,0.0,42.0,1,Engineering | Operator Error,0,0.18663414102351747,-1.9050243899723531
+Brake,Operator Error;Bent Backwards,6,28,4.666666666666667,12,0.8333333333333334,0.16666666666666666,0.16666666666666666,0.6666666666666666,0.3333333333333333,58.666666666666664,6,Brake | Operator Error;Bent Backwards,1,0.10045456766667822,0.12708087834608803
+Manual Machining,Painting;Cosmetic Damage,1,24,24.0,24,1.0,0.0,0.0,0.0,0.0,44.0,1,Manual Machining | Painting;Cosmetic Damage,0,-0.012681622885240685,-1.7890388511062534
+Paint,Dimensional Failure,5,23,4.6,8,0.8,0.0,0.2,1.0,0.2,52.8,5,Paint | Dimensional Failure,1,-0.039234234023897266,0.21871216868455726
+Manual Machining,Hardware Installed Incorrectly,1,23,23.0,23,1.0,0.0,0.0,0.0,0.0,41.0,1,Manual Machining | Hardware Installed Incorrectly,0,-0.04697268175879475,-1.8363676372924345
+Paint,Contamination,3,22,7.333333333333333,11,0.3333333333333333,0.3333333333333333,0.0,0.3333333333333333,0.0,87.33333333333333,3,Paint | Contamination,1,-0.1661559526121634,0.07378646164328533
+Paint,Hardware Installed Incorrectly,2,21,10.5,19,0.5,0.0,0.0,0.5,0.0,56.5,2,Paint | Hardware Installed Incorrectly,1,-0.06186394249540497,-0.47878363992286815
+Manual Machining,Painting,1,20,20.0,20,1.0,0.0,0.0,0.0,0.0,44.0,1,Manual Machining | Painting,0,-0.14598750477991718,-1.738379042261066
+Brake,Dimensional Failure;Documentation / Revision Issue,2,19,9.5,17,0.0,0.0,0.0,1.0,0.5,74.0,2,Brake | Dimensional Failure;Documentation / Revision Issue,1,0.02007354505758109,1.6532066126253298
+Hardware,Dimensional Failure,5,18,3.6,13,0.6,0.2,0.0,1.0,0.4,75.2,5,Hardware | Dimensional Failure,1,0.004024049595987184,1.247662669291193
+(blank),Hardware Installed Incorrectly,2,18,9.0,16,0.5,0.0,0.0,0.0,0.0,41.0,2,(blank) | Hardware Installed Incorrectly,0,-0.17353829012150004,-1.4013217642844127
+(blank),Operator Error,3,17,5.666666666666667,14,1.0,0.0,0.0,1.0,0.3333333333333333,133.0,3,(blank) | Operator Error,1,-0.16178929924899765,2.0399319342093105
+Brake,Operator Error;Cosmetic Damage,3,17,5.666666666666667,8,1.0,0.3333333333333333,0.0,1.0,0.6666666666666666,107.33333333333333,3,Brake | Operator Error;Cosmetic Damage,3,-0.3099915795780713,2.106672971524517
+Brake,Operator Error;Weld Defect,1,17,17.0,17,1.0,0.0,0.0,1.0,1.0,61.0,1,Brake | Operator Error;Weld Defect,3,-0.1511018113851111,1.6100108789524035
+Paint,Cosmetic Damage,4,16,4.0,6,0.25,0.0,0.0,0.25,0.25,58.5,4,Paint | Cosmetic Damage,1,-0.17817057826686342,-0.07666468751828484
+Brake,Operator Error;Missing Components,2,16,8.0,8,0.5,0.0,0.0,0.0,0.0,90.0,2,Brake | Operator Error;Missing Components,1,-0.32702512673303635,-0.3817066378322697
+Brake,Wrong Material,2,16,8.0,11,0.0,1.0,0.0,0.5,0.0,65.5,2,Brake | Wrong Material,1,-0.2916670615176164,0.009320580421083227
+Handling,Bent Backwards;Painting,1,16,16.0,16,1.0,0.0,0.0,0.0,0.0,53.0,1,Handling | Bent Backwards;Painting,0,-0.27639962147493885,-1.507738018223445
+Hardware,Wrong Material,1,16,16.0,16,0.0,0.0,0.0,1.0,0.0,81.0,1,Hardware | Wrong Material,1,-0.04672826204676189,0.8875149587887907
+(blank),Bent Backwards,2,15,7.5,11,1.0,0.0,0.0,0.5,0.0,116.5,2,(blank) | Bent Backwards,1,-0.3356925914234881,0.4981927634256333
+Engineering,Wrong Material,2,15,7.5,10,0.0,0.5,0.0,0.5,0.5,123.0,2,Engineering | Wrong Material,1,-0.2173590805162253,2.0278452353983285
+Brake,Cosmetic Damage;Dimensional Failure,1,15,15.0,15,1.0,0.0,0.0,1.0,0.0,77.0,1,Brake | Cosmetic Damage;Dimensional Failure,1,-0.25643336490774754,0.25966016278084936
+Deburr,Wrong Material;Cosmetic Damage,1,15,15.0,15,1.0,0.0,0.0,0.0,0.0,50.0,1,Deburr | Wrong Material;Cosmetic Damage,0,-0.3106906803484929,-1.555066804409626
+Hardware,Bent Backwards,2,14,7.0,11,0.5,0.0,0.0,0.0,0.0,53.0,2,Hardware | Bent Backwards,0,-0.3004345600121391,-1.1243902404620416
+(blank),Dimensional Failure;Bent Backwards,1,13,13.0,13,1.0,0.0,0.0,1.0,0.0,49.0,1,(blank) | Dimensional Failure;Bent Backwards,1,-0.33208913092067865,-0.27495149117301704
+Brake,Documentation / Revision Issue;Dimensional Failure,1,13,13.0,13,1.0,0.0,0.0,0.0,0.0,43.0,1,Brake | Documentation / Revision Issue;Dimensional Failure,0,-0.3795943275622294,-1.6697222895811472
+Deburr,Painting,1,13,13.0,13,0.0,0.0,0.0,0.0,0.0,140.0,1,Deburr | Painting,1,-0.17331345477847934,0.8306033489599047
+Brake,Operator Error;Missing Feature,2,12,6.0,11,1.0,0.0,0.0,0.0,0.0,42.0,2,Brake | Operator Error;Missing Feature,0,-0.4096838309999806,-1.615807187455641
+Weld,Bent Backwards,1,12,12.0,12,1.0,1.0,0.0,0.0,0.0,53.0,1,Weld | Bent Backwards,0,-0.5334575799837671,-1.4821728654940585
+Brake,Dimensional Failure;Painting,4,11,2.75,7,0.25,0.0,0.0,1.0,0.5,82.5,4,Brake | Dimensional Failure;Painting,1,-0.1384497932617555,1.7905051560297172
+Brake,Dimensional Failure;Contamination,2,11,5.5,6,1.0,0.0,0.0,1.0,0.0,112.5,2,Brake | Dimensional Failure;Contamination,1,-0.44494532285928984,1.092549343268043
+Weld,Contamination,1,11,11.0,11,1.0,0.0,0.0,1.0,0.0,76.0,1,Weld | Contamination,1,-0.3900607762690524,0.29032205882687745
+Weld,Wrong Material,1,11,11.0,11,1.0,0.0,0.0,0.0,0.0,50.0,1,Weld | Wrong Material,0,-0.4439965622431694,-1.5044069955644386
+Brake,Bent Backwards;Cosmetic Damage,5,10,2.0,4,0.6,0.2,0.0,0.4,0.2,88.4,5,Brake | Bent Backwards;Cosmetic Damage,1,-0.24474393956032453,0.45660928865485445
+Brake,Cosmetic Damage,5,10,2.0,6,0.4,0.6,0.0,0.4,0.2,56.0,5,Brake | Cosmetic Damage,1,-0.23187492430013307,-0.09697864332592787
+Handling,Dimensional Failure,3,10,3.3333333333333335,6,0.6666666666666666,0.0,0.0,1.0,0.3333333333333333,65.66666666666667,3,Handling | Dimensional Failure,1,-0.3272278703865934,0.9317800706253508
+Brake,Cosmetic Damage;Hardware Installed Incorrectly,1,10,10.0,10,0.0,0.0,0.0,1.0,1.0,65.0,1,Brake | Cosmetic Damage;Hardware Installed Incorrectly,3,-0.20800847231347838,2.33918529265072
+Engineering,Painting,1,10,10.0,10,1.0,0.0,0.0,0.0,0.0,44.0,1,Engineering | Painting,0,-0.47925220951660846,-1.6117295201480974
+Engineering,Wrong Material;Bent Backwards,1,10,10.0,10,1.0,1.0,0.0,0.0,0.0,146.0,1,Engineering | Wrong Material;Bent Backwards,1,-0.5702082805346719,0.4029629292503492
+Handling,Hardware Installed Incorrectly,1,10,10.0,10,1.0,0.0,0.0,1.0,1.0,60.0,1,Handling | Hardware Installed Incorrectly,3,-0.3847086341674233,1.6786676316323221
+Brake,Dimensional Failure;Wrong Material,3,9,3.0,5,0.3333333333333333,0.0,0.0,1.0,0.0,59.333333333333336,3,Brake | Dimensional Failure;Wrong Material,1,-0.3116889815675171,0.4335635670773277
+Brake,Dimensional Failure;Bent Backwards,2,9,4.5,8,0.5,0.0,0.0,1.0,0.0,49.0,2,Brake | Dimensional Failure;Bent Backwards,1,-0.3582134786038658,0.10404675709496106
+Handling,Cosmetic Damage,2,9,4.5,5,1.0,0.0,0.5,0.0,0.0,46.0,2,Handling | Cosmetic Damage,0,-0.428803111722773,-1.8624161857933257
+Handling,Wrong Material,2,9,4.5,5,0.0,0.0,0.0,0.5,0.5,107.5,2,Handling | Wrong Material,1,-0.3093875620265957,1.7762056276101725
+Laser,Painting,2,9,4.5,6,1.0,0.5,0.0,1.0,0.5,69.0,2,Laser | Painting,3,-0.5170625405385502,1.0667405634455152
+Paint,Weld Defect,2,9,4.5,8,1.0,0.0,0.0,0.0,0.0,37.0,2,Paint | Weld Defect,0,-0.49519410930558805,-1.6909755666194255
+Deburr,Hardware Installed Incorrectly,1,9,9.0,9,1.0,1.0,0.0,0.0,0.0,41.0,1,Deburr | Hardware Installed Incorrectly,0,-0.6372953450043142,-1.6841529624500793
+Brake,Bent Backwards;Wrong Material,2,8,4.0,6,1.0,0.5,0.0,1.0,0.0,84.0,2,Brake | Bent Backwards;Wrong Material,1,-0.5432342353570652,0.523297713896783
+Paint,Bent Backwards,2,8,4.0,4,0.5,0.0,0.0,1.0,0.0,84.0,2,Paint | Bent Backwards,1,-0.43158083751003656,0.8238324047122051
+Engineering,Painting;Missing Components,1,8,8.0,8,1.0,0.0,0.0,0.0,0.0,140.0,1,Engineering | Painting;Missing Components,1,-0.5150383216676284,0.3334000129937881
+Paint,Painting;Dimensional Failure,1,8,8.0,8,1.0,0.0,0.0,0.0,0.0,44.0,1,Paint | Painting;Dimensional Failure,0,-0.5459051504639468,-1.5863996157255038
+(blank),Dimensional Failure,2,7,3.5,6,0.5,0.0,0.0,1.0,0.5,74.0,2,(blank) | Dimensional Failure,1,-0.3841987872324594,1.4683656463189658
+Assembly,Operator Error;Wrong Material,1,7,7.0,7,1.0,0.0,0.0,1.0,0.0,73.0,1,Assembly | Operator Error;Wrong Material,1,-0.524331246563614,0.28098812927458705
+Hardware,Contamination,1,7,7.0,7,0.0,0.0,0.0,0.0,0.0,45.0,1,Hardware | Contamination,0,-0.4038175769501842,-0.9932086536924466
+Outside Processing,Bent Backwards,1,7,7.0,7,1.0,0.0,0.0,0.0,0.0,53.0,1,Outside Processing | Bent Backwards,0,-0.576337855737961,-1.3937534483217733
+Paint,Missing Feature,1,7,7.0,7,1.0,0.0,0.0,1.0,0.0,71.0,1,Paint | Missing Feature,1,-0.5249743054968706,0.24099230367626848
+Outside Processing,Missing Feature,2,6,3.0,5,0.5,0.0,0.0,0.5,0.0,55.5,2,Outside Processing | Missing Feature,1,-0.4628141779641379,-0.37853728568507905
+Brake,Wrong Material;Dimensional Failure,1,6,6.0,6,1.0,0.0,0.0,1.0,1.0,69.0,1,Brake | Wrong Material;Dimensional Failure,3,-0.515120750862445,1.909308655669943
+Handling,Cosmetic Damage;Dimensional Failure,1,6,6.0,6,1.0,0.0,0.0,0.0,0.0,46.0,1,Handling | Cosmetic Damage;Dimensional Failure,0,-0.6119150324780285,-1.5210738857045916
+Handling,Missing Feature,1,6,6.0,6,1.0,1.0,0.0,0.0,0.0,40.0,1,Handling | Missing Feature,0,-0.7375962858919499,-1.6661560186153481
+Outside Processing,Cosmetic Damage,2,5,2.5,3,1.0,0.0,0.0,0.5,0.0,61.5,2,Outside Processing | Cosmetic Damage,0,-0.5952832509424827,-0.5266784720009761
+Paint,Dimensional Failure;Cosmetic Damage,2,5,2.5,3,0.5,0.5,0.0,1.0,0.5,58.5,2,Paint | Dimensional Failure;Cosmetic Damage,1,-0.5258780684474759,1.1662597835518818
+Assembly,Wrong Material,1,5,5.0,5,1.0,0.0,0.0,0.0,0.0,50.0,1,Assembly | Wrong Material,0,-0.6439553850851844,-1.4284172822966574
+Handling,Cosmetic Damage;Contamination,1,5,5.0,5,1.0,0.0,0.0,1.0,0.0,77.0,1,Handling | Cosmetic Damage;Contamination,1,-0.589698069644439,0.3863096848938179
+Laser,Dimensional Failure;Hardware Installed Incorrectly,1,5,5.0,5,1.0,0.0,0.0,1.0,0.0,49.0,1,Laser | Dimensional Failure;Hardware Installed Incorrectly,1,-0.5987008947100319,-0.17363187348264214
+Paint,Dimensional Failure;Bent Backwards,1,5,5.0,5,1.0,0.0,0.0,1.0,0.0,80.0,1,Paint | Dimensional Failure;Bent Backwards,1,-0.588733481244554,0.44630342329129574
+Outside Processing,Dimensional Failure;Bent Backwards,2,4,2.0,3,1.0,0.5,0.0,1.0,0.0,97.0,2,Outside Processing | Dimensional Failure;Bent Backwards,1,-0.6320400780606271,0.8125038362720922
+Assembly,Weld Defect,1,4,4.0,4,0.0,1.0,0.0,1.0,1.0,56.0,1,Assembly | Weld Defect,3,-0.5346131369692998,2.2100991346102665
+Brake,Bent Backwards;Missing Feature,1,4,4.0,4,1.0,0.0,0.0,0.0,0.0,53.0,1,Brake | Bent Backwards;Missing Feature,0,-0.6763172671589683,-1.3557585916878827
+Brake,Painting;Dimensional Failure,1,4,4.0,4,1.0,1.0,0.0,0.0,0.0,44.0,1,Brake | Painting;Dimensional Failure,0,-0.802963108972775,-1.560834462996117
+Hardware,Hardware Installed Incorrectly;Dimensional Failure,1,4,4.0,4,1.0,0.0,0.0,0.0,0.0,41.0,1,Hardware | Hardware Installed Incorrectly;Dimensional Failure,0,-0.6801756207585081,-1.595733545277794
+Hardware,Painting,1,4,4.0,4,1.0,0.0,0.0,1.0,0.0,75.0,1,Hardware | Painting,1,-0.6236675990513647,0.3589788115067961
+Outside Processing,Weld Defect;Cosmetic Damage,1,4,4.0,4,1.0,0.0,0.0,0.0,0.0,37.0,1,Outside Processing | Weld Defect;Cosmetic Damage,0,-0.6814617386250215,-1.6757251964744313
+Hardware,Cosmetic Damage,2,3,1.5,2,0.5,0.0,0.0,0.5,0.0,109.5,2,Hardware | Cosmetic Damage,1,-0.5293542177386745,0.7261711903015342
+Assembly,Cosmetic Damage,1,3,3.0,3,1.0,0.0,0.0,1.0,0.0,77.0,1,Assembly | Cosmetic Damage,1,-0.6563510105917771,0.41163958931641154
+Brake,Bent Backwards;Painting,1,3,3.0,3,1.0,0.0,0.0,1.0,1.0,72.0,1,Brake | Bent Backwards;Painting,3,-0.6141355738835674,2.0072972507013116
+Brake,Operator Error;Wrong Material,1,3,3.0,3,0.0,0.0,0.0,0.0,0.0,42.0,1,Brake | Operator Error;Wrong Material,0,-0.5380880472447458,-1.002542583244737
+Engineering,Cosmetic Damage;Dimensional Failure,1,3,3.0,3,0.0,0.0,0.0,0.0,0.0,46.0,1,Engineering | Cosmetic Damage;Dimensional Failure,0,-0.5368019293782326,-0.9225509320480999
+Engineering,Hardware Installed Incorrectly,1,3,3.0,3,1.0,0.0,0.0,1.0,0.0,72.0,1,Engineering | Hardware Installed Incorrectly,1,-0.6579586579249187,0.3116500253206151
+Hardware,Dimensional Failure;Hardware Installed Incorrectly,1,3,3.0,3,1.0,0.0,0.0,1.0,1.0,68.0,1,Hardware | Dimensional Failure;Hardware Installed Incorrectly,3,-0.6154216917500807,1.9273055995046744
+Laser,Dimensional Failure;Wrong Material,1,3,3.0,3,1.0,1.0,0.0,1.0,1.0,68.0,1,Laser | Dimensional Failure;Wrong Material,3,-0.7391737683642324,1.9022109433888736
+Laser,Wrong Material,1,3,3.0,3,1.0,0.0,0.0,1.0,0.0,81.0,1,Laser | Wrong Material,1,-0.6550648927252639,0.4916312405130487
+Outside Processing,Wrong Material,1,3,3.0,3,0.0,0.0,0.0,0.0,0.0,50.0,1,Outside Processing | Wrong Material,0,-0.5355158115117192,-0.8425592808514628
+Paint,Dimensional Failure;Wrong Material,1,3,3.0,3,0.0,0.0,0.0,1.0,0.0,49.0,1,Paint | Dimensional Failure;Wrong Material,1,-0.49026132113656673,0.41222612796255254
+Paint,Painting,2,2,1.0,1,0.5,0.5,0.0,1.0,0.0,75.0,2,Paint | Painting,1,-0.6075025563810257,0.669361259756563
+Brake,Dimensional Failure;Cosmetic Damage,1,2,2.0,2,1.0,1.0,0.0,1.0,0.0,49.0,1,Brake | Dimensional Failure;Cosmetic Damage,1,-0.8224323827451909,-0.16073167296455232
+Brake,Documentation / Revision Issue,1,2,2.0,2,0.0,0.0,0.0,1.0,0.0,74.0,1,Brake | Documentation / Revision Issue,1,-0.5155495549445281,0.9248389001528317
+Engineering,Weld Defect;Cosmetic Damage,1,2,2.0,2,1.0,0.0,0.0,1.0,1.0,87.0,1,Engineering | Weld Defect;Cosmetic Damage,3,-0.6426391023578119,2.319930894899998
+Handling,Operator Error;Cosmetic Damage,1,2,2.0,2,1.0,0.0,0.0,0.0,0.0,42.0,1,Handling | Operator Error;Cosmetic Damage,0,-0.7465070322392181,-1.5504057280560413
+Hardware,Missing Feature,1,2,2.0,2,1.0,1.0,0.0,0.0,0.0,40.0,1,Hardware | Missing Feature,0,-0.8709021677866265,-1.6154962097701606
+Hardware,Operator Error,1,2,2.0,2,1.0,0.0,0.0,0.0,0.0,42.0,1,Hardware | Operator Error,0,-0.7465070322392181,-1.5504057280560413
+Outside Processing,Dimensional Failure;Cosmetic Damage,1,2,2.0,2,1.0,0.0,0.0,1.0,0.0,80.0,1,Outside Processing | Dimensional Failure;Cosmetic Damage,1,-0.6887128926655613,0.4842982799251863
+Weld,Hardware Installed Incorrectly,1,2,2.0,2,0.0,0.0,0.0,1.0,1.0,156.0,1,Weld | Hardware Installed Incorrectly,3,-0.44536105463965475,4.26031497506459
+Weld,Operator Error,1,2,2.0,2,1.0,0.0,0.0,0.0,0.0,42.0,1,Weld | Operator Error,0,-0.7465070322392181,-1.5504057280560413
+Weld,Wrong Material;Dimensional Failure,1,2,2.0,2,1.0,0.0,0.0,1.0,0.0,81.0,1,Weld | Wrong Material;Dimensional Failure,1,-0.6883913631989331,0.5042961927243456
+Engineering,Bent Backwards,2,1,0.5,1,0.5,0.0,0.0,0.5,0.0,116.5,2,Engineering | Bent Backwards,1,-0.5641541499270293,0.8788423793272133
+Outside Processing,Painting,2,1,0.5,1,1.0,0.0,0.0,0.5,0.0,59.5,2,Outside Processing | Painting,0,-0.6700275867852449,-0.5413026987361668
+Brake,Dimensional Failure;Missing Components,1,1,1.0,1,1.0,1.0,0.0,1.0,0.0,49.0,1,Brake | Dimensional Failure;Missing Components,1,-0.85575885321886,-0.1480667207532555
+Brake,Painting;Cosmetic Damage,1,1,1.0,1,1.0,0.0,0.0,1.0,0.0,75.0,1,Brake | Painting;Cosmetic Damage,1,-0.7236470104723721,0.3969736681406867
+Deburr,Missing Feature;Contamination,1,1,1.0,1,0.0,0.0,0.0,0.0,0.0,40.0,1,Deburr | Missing Feature;Contamination,0,-0.6053840471253408,-1.017208504420462
+Engineering,Contamination;Hardware Installed Incorrectly,1,1,1.0,1,0.0,0.0,0.0,0.0,0.0,45.0,1,Engineering | Contamination;Hardware Installed Incorrectly,0,-0.6037763997921992,-0.9172189404246655
+Engineering,Weld Defect,1,1,1.0,1,1.0,0.0,0.0,1.0,1.0,152.0,1,Engineering | Weld Defect,3,-0.6550661575006405,3.6324601790566486
+Handling,Weld Defect,1,1,1.0,1,1.0,1.0,0.0,0.0,0.0,37.0,1,Handling | Weld Defect,0,-0.9051932266601806,-1.6628249959563417
+Hardware,Missing Components,1,1,1.0,1,1.0,1.0,0.0,1.0,1.0,91.0,1,Hardware | Missing Components,3,-0.7984315315791195,2.387492842192131
+Laser,Cosmetic Damage;Bent Backwards,1,1,1.0,1,1.0,0.0,0.0,0.0,0.0,46.0,1,Laser | Cosmetic Damage;Bent Backwards,0,-0.778547384846374,-1.4577491246481074
+Laser,Missing Components;Wrong Material,1,1,1.0,1,1.0,1.0,0.0,0.0,0.0,41.0,1,Laser | Missing Components;Wrong Material,0,-0.9039071087936673,-1.5828333447597045
+Outside Processing,Contamination,1,1,1.0,1,1.0,0.0,0.0,1.0,1.0,64.0,1,Outside Processing | Contamination,3,-0.6833607505639323,1.8726438527306308
+Outside Processing,Wrong Material;Cosmetic Damage,1,1,1.0,1,0.0,1.0,0.0,0.0,0.0,146.0,1,Outside Processing | Wrong Material;Cosmetic Damage,1,-0.6950540002768908,1.0774755961746219
+Weld,Dimensional Failure;Missing Feature,1,1,1.0,1,1.0,0.0,1.0,1.0,0.0,49.0,1,Weld | Dimensional Failure;Missing Feature,4,-0.4917056186770414,-0.8489856761087858
+Outside Processing,Weld Defect,1,0,0.0,0,1.0,1.0,0.0,0.0,0.0,37.0,1,Outside Processing | Weld Defect,0,-0.9385196971338498,-1.6501600437450448
+Paint,Cosmetic Damage;Dimensional Failure,1,0,0.0,0,1.0,0.0,0.0,1.0,0.0,77.0,1,Paint | Cosmetic Damage;Dimensional Failure,1,-0.7563304220127846,0.4496344459503021
+Paint,Wrong Material,1,0,0.0,0,1.0,0.0,0.0,0.0,0.0,50.0,1,Paint | Wrong Material,0,-0.8105877374535299,-1.3650925212401732
